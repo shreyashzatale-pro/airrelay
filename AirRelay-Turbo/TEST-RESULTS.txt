@@ -1,0 +1,11 @@
+Linux/Python + JVM loopback verification, patched Trusted source
+PASS one-use enrollment and replay rejection
+PASS UDP discovery, cached IP, changed IP, wrong Mac, unauthorized token
+PASS two-way SHA-256 + receipt: JPEG 418487 B, PNG 386835 B, MP4 10735987 B, PDF 4111 B, empty TXT, binary 1100000 B
+PASS corrupted upload rejected
+PASS pairing restart, revocation, replacement and queue isolation
+PASS missing receive folder auto-created, 4.5 MB verified TLS upload
+PASS simulated 80 GiB Content-Length reaches storage check; >100 GiB rejected
+PASS prior folder repair, idempotence and unexpected source rejection
+PASS bash syntax and Python compile
+Not tested: actual 20–100 GiB file, Android phone throughput, Mac launchctl, native Finder/Shortcuts configuration. No physical-device installation performed.
