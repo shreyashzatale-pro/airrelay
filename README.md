@@ -1,5 +1,9 @@
 # AirRelay — trusted wireless file sharing
 
+![AirRelay — project cover](portfolio-cover.svg)
+
+[Developer portfolio](https://github.com/shreyashzatale-pro) · [All projects](https://github.com/shreyashzatale-pro?tab=repositories)
+
 The original source is preserved in three version directories:
 
 1. [AirRelay Trusted 4.0](AirRelay-Trusted/README.md): base install, Android share target and Mac receiver. One-time USB pairing, pinned TLS and SHA-256 verification.
